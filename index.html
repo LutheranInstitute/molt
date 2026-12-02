@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>MOLT · la familia de dominios molt</title>
+<meta name="description" content="MOLT: el centro de la familia de dominios molt. molt.photos es æ://motion_pictures, la sala de cine abierta; molt.school, molt.earth y moltcontextprotocol vienen pronto. #opensourceware">
+<meta property="og:title" content="MOLT · molt.photos · molt.school · molt.earth · moltcontextprotocol">
+<meta property="og:description" content="El centro de la familia molt. æ://motion_pictures, la sala de cine abierta, en vivo; los demás dominios, próximamente. #opensourceware · #OSW">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://lutheraninstitute.github.io/molt/">
+<meta name="theme-color" content="#F3EEE3">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3E%3Crect x='1' y='1' width='12' height='12' fill='%23F2C94C' stroke='%23111' stroke-width='2'/%3E%3Crect x='9' y='9' width='12' height='12' fill='%234C9BE8' stroke='%23111' stroke-width='2'/%3E%3Crect x='17' y='17' width='12' height='12' fill='%233DDC84' stroke='%23111' stroke-width='2'/%3E%3C/svg%3E">
+<style>
+:root{--paper:#F3EEE3;--ink:#111;--y:#F2C94C;--b:#4C9BE8;--g:#3DDC84;--dim:#5a564e;--line:2px solid var(--ink)}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;overflow-x:hidden}
+a{color:inherit}
+.mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace}
+.h{font-family:"HelveticaNeue-CondensedBold","Avenir Next Condensed","Oswald","Bebas Neue","Roboto Condensed","sans-serif-condensed","Arial Narrow","DejaVu Sans Condensed","Liberation Sans Narrow",Impact,sans-serif;font-stretch:condensed;font-weight:800;text-transform:uppercase;letter-spacing:.01em;line-height:.92;margin:0}
+.wrap{max-width:1120px;margin:0 auto;padding:0 18px}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;min-height:44px;background:var(--y);padding:10px;border:var(--line);z-index:9}
+header.top{position:sticky;top:0;z-index:5;background:var(--paper);border-bottom:var(--line)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:60px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;min-height:44px}
+.brand b{font-size:26px}
+.lang{display:flex;border:var(--line)}
+.lang button{min-width:48px;min-height:44px;border:0;background:transparent;font:700 15px/1 ui-monospace,Menlo,monospace;cursor:pointer;color:var(--ink)}
+.lang button+button{border-left:var(--line)}
+.lang button[aria-pressed="true"]{background:var(--ink);color:var(--paper)}
+:focus-visible{outline:3px solid var(--b);outline-offset:2px}
+.hero{border-bottom:var(--line);padding:28px 0 34px}
+.hero .wrap{display:grid;gap:24px;align-items:center}
+.hero h1{font-size:clamp(68px,22vw,168px)}
+.prompt{font-size:15px;margin:10px 0 0}
+.prompt::before{content:">_ ";font-weight:700}
+.lede{font-size:18px;max-width:34em;margin:16px 0 0}
+.loop{position:relative;border:var(--line);background:#161616;aspect-ratio:9/16;max-height:72vh;margin:0 auto;width:min(100%,360px);overflow:hidden}
+.loop video{width:100%;height:100%;object-fit:cover;display:block}
+.loop .tag{position:absolute;left:0;bottom:0;right:0;display:flex;justify-content:space-between;gap:8px;background:var(--paper);border-top:var(--line);padding:0 10px;font-size:13px}
+.loop .tag a{display:inline-flex;align-items:center;min-height:44px;font-weight:700}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 16px;border:var(--line);background:var(--paper);text-decoration:none;font:700 15px/1.1 ui-monospace,Menlo,monospace;cursor:pointer;color:var(--ink)}
+.btn.solid{background:var(--ink);color:var(--paper)}
+.btn:hover{background:var(--y);color:var(--ink)}
+.row{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+section{padding:34px 0;border-bottom:var(--line)}
+section h2{font-size:clamp(40px,11vw,76px)}
+.kicker{font-size:13px;margin:0 0 8px;color:var(--dim)}
+.grid{display:grid;gap:14px;margin-top:20px}
+.card{border:var(--line);background:var(--paper);padding:16px;display:flex;flex-direction:column;gap:10px;position:relative}
+.card .d{font-size:clamp(24px,7vw,32px);overflow-wrap:anywhere}
+.card p{margin:0}
+.card .st{align-self:flex-start;font-size:12px;font-weight:700;border:var(--line);padding:3px 8px}
+.card.live .st{background:var(--g)}
+.card.soon .st{background:var(--paper)}
+.card .sq{position:absolute;top:-2px;right:-2px;width:22px;height:22px;border:var(--line)}
+.card.feature{border-width:3px}
+.tlds{display:flex;flex-wrap:wrap;gap:6px}
+.tlds span{border:var(--line);padding:2px 8px;font-size:14px}
+.films{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:20px}
+.film{border:var(--line);background:var(--paper);display:flex;flex-direction:column;min-width:0}
+.film .scr{position:relative;aspect-ratio:9/16;background:#161616;border-bottom:var(--line)}
+.film .scr button{all:unset;cursor:pointer;display:block;width:100%;height:100%;position:relative}
+.film .scr button:focus-visible{outline:3px solid var(--b);outline-offset:-3px}
+.film img,.film video{width:100%;height:100%;object-fit:cover;display:block;background:#161616}
+.film .play{position:absolute;left:50%;top:50%;width:56px;height:56px;margin:-28px 0 0 -28px;background:var(--paper);border:var(--line);display:grid;place-items:center}
+.film .meta{min-width:0;padding:10px;display:flex;flex-direction:column;gap:6px;flex:1}
+.film .t{font-size:clamp(17px,4.6vw,22px);overflow-wrap:anywhere;word-break:break-word}
+.film .s{font-size:13px;color:var(--dim);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.film .m{font-size:12px;margin-top:auto;display:flex;justify-content:space-between;gap:6px;flex-wrap:wrap}
+.film .m a{min-height:44px;display:inline-flex;align-items:center;font-weight:700}
+.badge{font-size:11px;border:1px solid var(--ink);padding:1px 6px;align-self:flex-start}
+.note{border:var(--line);padding:14px;background:var(--paper)}
+.skel{aspect-ratio:9/16;border:var(--line);background:repeating-linear-gradient(135deg,transparent 0 10px,rgba(17,17,17,.08) 10px 12px)}
+footer{padding:30px 0 40px}
+.marks{display:flex;flex-wrap:wrap;gap:22px;align-items:center}
+.mark{display:flex;align-items:center;gap:10px;text-decoration:none}
+.mark svg{flex:none}
+.motto{font-size:clamp(30px,8vw,48px);margin:22px 0 6px}
+.small{font-size:13px;color:var(--dim)}
+.small a{display:inline-block;min-height:44px;line-height:44px}
+@media (min-width:720px){
+ .hero .wrap{grid-template-columns:1.3fr 1fr}
+ .grid{grid-template-columns:repeat(2,1fr)}
+ .card.feature{grid-column:1/-1}
+ .films{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media (min-width:1040px){.films{grid-template-columns:repeat(4,minmax(0,1fr))}.grid{grid-template-columns:repeat(3,1fr)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main" data-es="Saltar al contenido" data-en="Skip to content">Saltar al contenido</a>
+<header class="top"><div class="wrap">
+ <a class="brand" href="#main" aria-label="MOLT">
+  <svg width="38" height="38" viewBox="0 0 30 30" aria-hidden="true"><rect x="1" y="1" width="12" height="12" fill="#F2C94C" stroke="#111" stroke-width="2"/><rect x="9" y="9" width="12" height="12" fill="#4C9BE8" stroke="#111" stroke-width="2"/><rect x="17" y="17" width="12" height="12" fill="#3DDC84" stroke="#111" stroke-width="2"/><text x="23" y="26.6" font-size="8" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700">æ</text></svg>
+  <b class="h">MOLT</b>
+ </a>
+ <div class="lang" role="group" aria-label="Idioma / Language">
+  <button type="button" data-lang="es" aria-pressed="true">ES</button>
+  <button type="button" data-lang="en" aria-pressed="false">EN</button>
+ </div>
+</div></header>
+
+<main id="main">
+<div class="hero"><div class="wrap">
+ <div>
+  <p class="kicker mono">molt://</p>
+  <h1 class="h">MOLT</h1>
+  <p class="prompt mono" data-es="la familia de dominios molt" data-en="the molt family of domains">la familia de dominios molt</p>
+  <p class="lede" data-es="Mudar es crecer en público. Este es el centro de los dominios molt: una sala de cine abierta que ya funciona y otros espacios que vienen pronto." data-en="To molt is to grow in public. This is the hub of the molt domains: an open film sala that already works, and other spaces coming soon.">Mudar es crecer en público. Este es el centro de los dominios molt: una sala de cine abierta que ya funciona y otros espacios que vienen pronto.</p>
+  <div class="row">
+   <a class="btn solid" href="#cartelera" data-es="&gt;_ Ver la cartelera" data-en="&gt;_ See what's showing">&gt;_ Ver la cartelera</a>
+   <a class="btn" href="#dominios" data-es="Dominios" data-en="Domains">Dominios</a>
+  </div>
+ </div>
+ <figure class="loop" style="margin:0 auto">
+  <video id="hero" muted loop playsinline preload="metadata" aria-label="æ dude en retícula de puntos" src="https://lutheraninstitute.github.io/molt-photos/dots/ae-dude-dots.mp4"></video>
+  <figcaption class="tag mono"><span style="display:inline-flex;align-items:center" data-es="retícula de puntos" data-en="dot lattice">retícula de puntos</span><a href="https://lutheraninstitute.github.io/molt-photos/dots/ae-dude-dots.html" data-es="abrir ↗" data-en="open ↗">abrir ↗</a></figcaption>
+ </figure>
+</div></div>
+
+<section id="dominios"><div class="wrap">
+ <p class="kicker mono">&gt;_ ls molt.*</p>
+ <h2 class="h" data-es="Dominios" data-en="Domains">Dominios</h2>
+ <div class="grid">
+  <article class="card live feature">
+   <span class="sq" style="background:var(--g)" aria-hidden="true"></span>
+   <h3 class="h d">molt.photos</h3>
+   <p class="mono">æ://motion_pictures</p>
+   <p data-es="La sala de cine abierta: películas cortas en español hechas con herramientas abiertas, con subtítulos ES/EN, licencia libre y crédito para cada voz y recurso." data-en="The open film sala: short Spanish-language films made with open tools, with ES/EN subtitles, a free license and credit for every voice and asset.">La sala de cine abierta: películas cortas en español hechas con herramientas abiertas, con subtítulos ES/EN, licencia libre y crédito para cada voz y recurso.</p>
+   <span class="st mono" data-es="EN VIVO" data-en="LIVE">EN VIVO</span>
+   <div class="row" style="margin-top:4px">
+    <a class="btn solid" href="https://lutheraninstitute.github.io/molt-photos/" data-es="Entrar a la sala ↗" data-en="Enter the sala ↗">Entrar a la sala ↗</a>
+    <a class="btn" href="https://github.com/LutheranInstitute/molt-photos" data-es="Repo ↗" data-en="Repo ↗">Repo ↗</a>
+   </div>
+  </article>
+  <article class="card soon">
+   <span class="sq" style="background:var(--y)" aria-hidden="true"></span>
+   <h3 class="h d">molt.school</h3>
+   <p data-es="Un espacio para aprender, cercano al #opencourseware del Instituto." data-en="A space for learning, close to the Institute's #opencourseware.">Un espacio para aprender, cercano al #opencourseware del Instituto.</p>
+   <span class="st mono" data-es="PRÓXIMAMENTE" data-en="COMING SOON">PRÓXIMAMENTE</span>
+  </article>
+  <article class="card soon">
+   <span class="sq" style="background:var(--b)" aria-hidden="true"></span>
+   <h3 class="h d">molt.earth</h3>
+   <p data-es="Un dominio de la familia molt. Aún sin publicar." data-en="A domain in the molt family. Not published yet.">Un dominio de la familia molt. Aún sin publicar.</p>
+   <span class="st mono" data-es="PRÓXIMAMENTE" data-en="COMING SOON">PRÓXIMAMENTE</span>
+  </article>
+  <article class="card soon">
+   <span class="sq" style="background:var(--ink)" aria-hidden="true"></span>
+   <h3 class="h d">moltcontext&shy;protocol</h3>
+   <div class="tlds mono"><span>.com</span><span>.net</span><span>.org</span></div>
+   <p data-es="Tres dominios de la familia molt. Aún sin publicar." data-en="Three domains in the molt family. Not published yet.">Tres dominios de la familia molt. Aún sin publicar.</p>
+   <span class="st mono" data-es="PRÓXIMAMENTE" data-en="COMING SOON">PRÓXIMAMENTE</span>
+  </article>
+ </div>
+</div></section>
+
+<section id="cartelera"><div class="wrap">
+ <p class="kicker mono">&gt;_ cat motion_pictures.json</p>
+ <h2 class="h" data-es="Cartelera" data-en="Now showing">Cartelera</h2>
+ <p data-es="En vivo desde æ://motion_pictures, la más reciente primero. Toca un póster para verla aquí." data-en="Live from æ://motion_pictures, newest first. Tap a poster to watch it here.">En vivo desde æ://motion_pictures, la más reciente primero. Toca un póster para verla aquí.</p>
+ <div id="films" class="films" aria-live="polite">
+  <div class="skel"></div><div class="skel"></div>
+ </div>
+ <div class="row">
+  <a class="btn" href="https://lutheraninstitute.github.io/molt-photos/" data-es="Toda la sala ↗" data-en="The whole sala ↗">Toda la sala ↗</a>
+  <a class="btn" href="https://lutheraninstitute.github.io/molt-photos/motion_pictures.json">motion_pictures.json ↗</a>
+ </div>
+</div></section>
+
+<section id="puntos"><div class="wrap">
+ <p class="kicker mono">&gt;_ dots</p>
+ <h2 class="h" data-es="Retícula de puntos" data-en="Dot lattice">Retícula de puntos</h2>
+ <p style="max-width:40em" data-es="Una capa visual para las películas: figuras hechas de puntos que se deshacen y se vuelven a armar. Motor ascii-art de 0xSero (MIT), con efectos nuestros." data-en="A visual layer for the films: figures made of dots that come apart and reassemble. 0xSero's ascii-art engine (MIT), with our own effects.">Una capa visual para las películas: figuras hechas de puntos que se deshacen y se vuelven a armar. Motor ascii-art de 0xSero (MIT), con efectos nuestros.</p>
+ <div class="row">
+  <a class="btn solid" href="https://lutheraninstitute.github.io/molt-photos/dots/ae-dude-dots.html" data-es="æ dude en puntos ↗" data-en="æ dude in dots ↗">æ dude en puntos ↗</a>
+ </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+ <div class="marks">
+  <span class="mark" aria-label="L:// Lutheran Institute">
+   <svg width="52" height="52" viewBox="0 0 52 52" aria-hidden="true"><rect x="1" y="1" width="50" height="50" fill="#F3EEE3" stroke="#111" stroke-width="2"/><text x="26" y="33" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-size="19" font-weight="700" fill="#111">L://</text></svg>
+   <span><b class="h" style="font-size:20px">Lutheran Institute</b><br><span class="small" data-es="Instituto Luterano Latinoamericano" data-en="Latin American Lutheran Institute">Instituto Luterano Latinoamericano</span></span>
+  </span>
+  <a class="mark" href="https://github.com/LutheranInstitute/ae-dude" aria-label="æ dude">
+   <svg xmlns="http://www.w3.org/2000/svg" width="52" height="52" aria-hidden="true" focusable="false" viewBox="141.6 -85.9 804.0 804.0"><rect x="141.6" y="-85.9" width="804.0" height="804.0" rx="144.7" fill="#00001B"/><g fill="none" stroke="#38C8FF" stroke-width="27.3" stroke-linecap="round" stroke-linejoin="round"><path d="M688.7,163.7 C696.2,162.9 703.9,163.0 711.5,163.5 C717.6,163.8 723.7,165.1 729.7,166.3 C733.7,167.0 737.7,168.0 741.6,169.3 C748.1,171.5 754.6,173.9 760.7,176.9 C764.6,178.8 768.2,181.3 771.7,183.8 C775.2,186.2 778.5,188.9 781.7,191.7 C785.2,194.8 788.5,198.2 791.6,201.6 C794.3,204.5 797.0,207.4 799.1,210.7 C803.3,217.2 807.5,223.7 810.5,230.8 C813.8,238.7 816.1,247.0 818.1,255.4 C819.3,260.8 819.6,266.3 820.0,271.8 C820.1,273.3 820.0,274.9 819.5,276.3 C819.2,277.5 818.7,278.8 817.7,279.5 C816.3,280.7 814.5,281.5 812.7,281.9 C809.8,282.6 806.7,282.7 803.6,282.8 C730.0,283.3 656.5,283.5 582.9,283.7 C581.0,283.7 579.2,283.7 577.4,283.3 C575.9,282.9 574.3,282.4 573.2,281.3 C572.0,280.0 571.3,278.1 571.1,276.4 C570.8,273.7 571.2,270.9 571.8,268.2 C572.4,264.8 573.5,261.4 574.7,258.1 C576.6,252.9 578.5,247.6 581.1,242.6 C585.3,234.8 590.0,227.1 595.1,219.8 C599.7,213.4 604.8,207.3 610.3,201.6 C615.0,196.7 620.2,192.1 625.7,188.1 C631.8,183.6 638.2,179.7 644.9,176.3 C651.0,173.2 657.5,170.6 664.1,168.7 C672.1,166.4 680.4,164.6 688.7,163.7Z"/><path d="M692.3,127.2 C698.1,126.8 703.9,126.7 709.7,126.8 C714.5,127.0 719.4,127.4 724.3,128.1 C732.2,129.2 740.1,130.5 748.0,132.3 C753.5,133.5 759.0,135.3 764.4,137.1 C769.7,139.0 774.9,141.0 779.9,143.5 C785.8,146.3 791.6,149.5 797.2,152.9 C801.7,155.6 805.9,158.7 810.0,161.9 C814.1,165.2 818.1,168.6 821.7,172.4 C826.2,177.0 830.5,181.9 834.4,187.0 C838.0,191.6 841.3,196.6 844.3,201.6 C847.3,206.6 850.1,211.8 852.6,217.1 C855.3,223.0 857.7,229.2 859.8,235.3 C862.2,241.9 864.3,248.6 865.9,255.4 C867.7,262.9 868.9,270.6 869.9,278.2 C871.2,287.0 872.1,295.8 872.9,304.7 C873.1,306.8 873.1,308.9 872.8,311.0 C872.6,312.6 872.1,314.1 871.5,315.5 C871.1,316.3 870.5,317.1 869.8,317.7 C868.8,318.4 867.7,319.1 866.5,319.3 C861.7,320.2 856.8,321.0 852.0,321.1 C767.1,321.6 682.3,320.7 597.5,321.1 C589.6,321.1 581.6,321.3 573.8,322.4 C571.9,322.6 570.0,323.6 569.0,325.1 C567.7,326.8 567.5,329.0 567.4,331.1 C567.1,336.3 567.0,341.5 567.6,346.6 C568.7,355.2 570.3,363.8 572.6,372.2 C574.7,379.7 577.7,387.0 580.9,394.1 C583.4,399.5 586.5,404.6 589.7,409.6 C592.4,413.7 595.3,417.8 598.6,421.4 C603.4,426.7 608.4,431.8 613.9,436.3 C619.0,440.6 624.5,444.5 630.3,447.8 C635.5,450.9 641.1,453.3 646.7,455.5 C652.1,457.6 657.5,459.4 663.1,460.6 C669.7,462.0 676.5,462.7 683.2,463.2 C688.1,463.6 692.9,463.6 697.8,463.3 C703.3,463.0 708.8,462.7 714.2,461.6 C721.3,460.3 728.4,458.7 735.2,456.3 C741.5,454.1 747.6,451.2 753.4,448.0 C757.7,445.6 761.5,442.7 765.3,439.6 C770.0,435.9 774.5,432.0 778.7,427.7 C782.8,423.5 786.6,418.9 790.0,414.1 C794.2,408.3 797.2,401.7 801.6,396.1 C803.1,394.4 805.1,392.9 807.3,392.3 C810.2,391.4 813.4,391.5 816.4,391.9 C825.6,393.0 834.7,395.0 843.7,396.9 C845.2,397.3 846.8,397.7 847.8,398.7 C848.8,399.6 849.3,401.0 849.3,402.3 C849.1,405.4 848.6,408.6 847.3,411.4 C844.9,416.6 841.7,421.4 838.4,426.0 C832.3,434.2 825.8,442.0 819.1,449.7 C816.0,453.2 812.6,456.3 809.1,459.3 C804.4,463.4 799.5,467.3 794.5,470.9 C789.2,474.7 783.7,478.3 778.1,481.6 C774.0,484.0 769.7,486.2 765.3,488.1 C758.1,491.2 750.8,494.1 743.4,496.5 C738.6,498.1 733.7,499.3 728.8,500.2 C721.6,501.6 714.3,502.9 706.9,503.4 C696.6,504.0 686.2,503.8 675.9,503.5 C671.3,503.3 666.8,502.8 662.2,502.1 C656.4,501.1 650.6,500.0 644.9,498.6 C639.4,497.2 633.9,495.7 628.5,493.7 C622.6,491.6 616.6,489.5 611.1,486.5 C602.3,481.6 593.9,475.9 585.6,470.0 C581.7,467.3 578.1,464.0 574.7,460.6 C569.9,456.0 565.2,451.1 560.9,446.0 C557.7,442.3 554.9,438.3 552.2,434.2 C548.3,428.3 545.1,422.0 541.0,416.2 C540.3,415.2 539.2,414.3 538.1,413.8 C537.0,413.2 535.7,412.9 534.5,412.9 C533.3,412.9 532.0,413.3 530.9,413.8 C529.7,414.4 528.5,415.2 527.5,416.2 C523.2,421.1 519.7,426.7 515.3,431.5 C509.2,438.0 502.8,444.3 496.2,450.3 C491.0,455.0 485.5,459.3 479.8,463.5 C473.9,467.8 467.8,472.0 461.6,475.7 C456.3,478.8 450.7,481.6 445.1,484.1 C438.3,487.2 431.3,490.0 424.2,492.5 C417.6,494.8 410.9,496.9 404.1,498.6 C396.9,500.4 389.6,502.1 382.2,503.1 C373.4,504.3 364.6,505.1 355.7,505.3 C346.3,505.5 336.9,505.3 327.5,504.3 C319.2,503.5 311.0,501.7 302.8,500.0 C299.1,499.3 295.4,498.4 291.9,497.1 C283.9,494.2 275.9,491.2 268.2,487.5 C264.0,485.6 260.1,483.1 256.3,480.4 C250.9,476.5 245.6,472.5 240.8,467.9 C236.8,464.0 233.1,459.8 230.0,455.2 C226.4,449.7 223.1,443.9 220.6,437.8 C218.4,432.3 216.8,426.4 215.7,420.5 C214.7,414.5 214.1,408.4 214.4,402.3 C214.7,395.2 215.7,388.1 217.5,381.3 C219.3,374.6 222.0,368.2 225.2,362.1 C228.2,356.6 231.8,351.4 235.8,346.6 C240.4,341.2 245.4,336.1 250.8,331.5 C256.0,327.2 261.6,323.4 267.3,319.8 C272.5,316.5 278.1,313.5 283.7,310.9 C289.0,308.3 294.5,306.2 300.1,304.2 C307.9,301.6 315.8,299.0 323.8,297.1 C334.7,294.4 345.6,292.3 356.7,290.6 C368.5,288.8 380.3,287.6 392.2,286.6 C403.8,285.6 415.3,285.0 426.9,284.7 C454.2,283.9 481.6,284.3 509.0,283.6 C512.9,283.5 516.8,282.9 520.6,282.1 C521.4,281.9 522.0,281.2 522.5,280.5 C523.0,279.8 523.3,279.0 523.4,278.2 C523.6,271.8 524.0,265.4 523.4,259.1 C522.4,249.5 520.9,240.0 518.6,230.8 C517.0,224.8 514.6,219.0 511.9,213.4 C509.7,208.9 507.0,204.6 503.8,200.7 C499.6,195.5 494.9,190.8 489.8,186.5 C485.4,182.8 480.4,179.5 475.2,176.9 C469.1,173.8 462.6,171.4 456.1,169.4 C449.2,167.4 442.2,165.7 435.1,164.9 C426.0,164.0 416.9,164.1 407.7,164.2 C404.4,164.2 401.0,164.7 397.7,165.3 C391.3,166.5 384.8,167.6 378.5,169.4 C368.7,172.2 358.9,175.3 349.4,179.1 C344.0,181.2 338.8,184.0 333.9,187.1 C328.4,190.5 323.2,194.3 318.3,198.5 C312.9,203.2 307.8,208.2 302.9,213.4 C298.5,218.3 295.0,223.9 290.5,228.7 C289.1,230.1 287.4,231.5 285.5,231.9 C281.3,232.8 277.0,232.7 272.7,232.3 C265.7,231.6 258.7,230.0 251.8,228.5 C250.3,228.2 248.8,227.7 247.5,226.9 C246.5,226.3 245.7,225.3 245.3,224.2 C244.9,222.8 244.9,221.3 245.1,219.8 C245.5,217.3 246.1,214.9 247.1,212.5 C248.1,210.3 249.4,208.1 250.9,206.1 C256.7,198.7 262.5,191.1 269.1,184.3 C275.6,177.8 282.8,172.2 290.1,166.7 C294.4,163.4 299.0,160.4 303.8,157.7 C310.0,154.1 316.3,150.6 322.9,147.7 C329.1,144.9 335.6,142.6 342.1,140.5 C349.0,138.2 356.0,136.2 363.0,134.4 C368.8,133.0 374.6,131.9 380.4,131.0 C386.4,130.0 392.5,128.9 398.6,128.7 C412.9,128.2 427.2,128.0 441.5,128.8 C449.5,129.3 457.3,131.1 465.2,132.5 C469.2,133.3 473.2,134.2 477.1,135.4 C482.0,136.9 486.9,138.5 491.7,140.5 C497.2,142.8 502.9,145.0 508.1,148.1 C515.1,152.1 521.8,156.7 528.1,161.7 C532.4,165.1 536.1,169.2 539.7,173.3 C544.2,178.5 547.7,184.4 552.2,189.5 C553.3,190.9 554.9,191.8 556.4,192.6 C557.5,193.1 558.8,193.3 560.1,193.2 C561.3,193.2 562.6,192.7 563.7,192.1 C565.0,191.5 566.3,190.6 567.3,189.5 C574.2,182.8 580.5,175.5 587.4,168.8 C590.6,165.8 594.0,163.1 597.5,160.4 C601.3,157.5 605.2,154.7 609.3,152.2 C614.0,149.3 619.0,146.8 623.9,144.4 C629.0,141.9 634.2,139.6 639.4,137.6 C643.6,136.0 647.9,134.7 652.2,133.6 C659.7,131.8 667.4,130.4 675.0,129.2 C680.7,128.2 686.5,127.6 692.3,127.2Z"/><path d="M498.0,321.5 C504.1,321.5 510.2,321.6 516.2,322.4 C517.4,322.5 518.5,323.3 519.2,324.2 C520.0,325.1 520.5,326.3 520.6,327.5 C520.9,329.9 520.9,332.4 520.7,334.8 C520.3,338.8 519.8,342.8 518.7,346.6 C516.9,352.9 514.5,358.9 511.8,364.9 C509.9,369.3 507.4,373.5 504.9,377.6 C502.7,381.4 500.4,385.1 497.9,388.6 C494.9,392.7 491.7,396.6 488.5,400.4 C486.0,403.5 483.4,406.6 480.6,409.5 C477.2,412.9 473.6,416.3 469.8,419.3 C461.8,425.6 453.7,432.0 445.1,437.5 C438.2,442.0 430.8,445.9 423.2,449.4 C416.5,452.5 409.4,455.1 402.3,457.2 C395.1,459.4 387.8,461.0 380.4,462.2 C373.4,463.3 366.4,463.9 359.4,464.3 C353.6,464.6 347.8,464.5 342.1,464.2 C336.9,463.9 331.6,463.4 326.6,462.3 C320.4,461.0 314.2,459.4 308.3,457.0 C302.6,454.8 297.1,451.9 291.9,448.7 C287.7,446.0 283.7,443.1 280.3,439.5 C276.8,435.7 273.9,431.4 271.6,426.9 C269.7,423.2 268.7,419.1 267.9,415.0 C267.1,411.4 266.7,407.8 266.8,404.1 C266.9,399.8 267.4,395.5 268.4,391.3 C269.5,387.2 271.1,383.2 273.0,379.5 C274.8,375.9 277.0,372.5 279.6,369.4 C282.8,365.6 286.3,362.0 290.1,358.7 C293.2,355.9 296.6,353.5 300.1,351.3 C304.2,348.7 308.5,346.3 312.9,344.2 C318.5,341.5 324.3,339.2 330.2,337.2 C336.2,335.2 342.3,333.6 348.4,332.4 C362.4,329.6 376.3,326.8 390.4,325.0 C403.7,323.3 417.1,322.5 430.5,322.0 C453.0,321.3 475.5,321.4 498.0,321.5Z"/></g></svg>
+   <span><b class="h" style="font-size:20px">æ dude</b><br><span class="small">Yæl Méndez</span></span>
+  </a>
+ </div>
+ <p class="h motto">Many agents. One principal.</p>
+ <p class="mono">#opensourceware · #OSW</p>
+ <p class="small">
+  <a href="https://github.com/LutheranInstitute/molt" data-es="Código: GPL-3.0 · repo ↗" data-en="Code: GPL-3.0 · repo ↗">Código: GPL-3.0 · repo ↗</a> ·
+  <a href="https://github.com/LutheranInstitute/ae-dude/blob/main/LICENSE-ASSETS.md">æ dude · Yael Méndez · Lutheran Institute (CC BY 4.0)</a> ·
+  <span data-es="Las películas llevan su propia licencia en la sala." data-en="Each film carries its own license in the sala.">Las películas llevan su propia licencia en la sala.</span>
+ </p>
+</div></footer>
+
+<script>
+(function(){
+"use strict";
+var BASE="https://lutheraninstitute.github.io/molt-photos/";
+var T={
+ es:{play:"Reproducir",min:"min",lang:"es",film:"Página ↗",err:"No pudimos cargar la cartelera ahora. Puedes verla directamente en la sala.",errBtn:"Abrir la sala ↗",draft:"corte en revisión",empty:"Aún no hay películas en la cartelera."},
+ en:{play:"Play",min:"min",lang:"en",film:"Page ↗",err:"We couldn't load the listings right now. You can see them directly in the sala.",errBtn:"Open the sala ↗",draft:"cut under review",empty:"No films in the listings yet."}
+};
+var lang=(function(){try{var s=localStorage.getItem("molt.lang");if(s==="es"||s==="en")return s}catch(e){}return /^es\b/i.test(navigator.language||"es")?"es":"en"})();
+var films=null,state="loading";
+function setLang(l){
+ lang=l;document.documentElement.lang=l;
+ try{localStorage.setItem("molt.lang",l)}catch(e){}
+ document.querySelectorAll("[data-"+l+"]").forEach(function(el){el.innerHTML=el.getAttribute("data-"+l)});
+ document.querySelectorAll(".lang button").forEach(function(b){b.setAttribute("aria-pressed",b.dataset.lang===l?"true":"false")});
+ var h=document.getElementById("hero");if(h)h.setAttribute("aria-label",l==="es"?"æ dude en retícula de puntos":"æ dude in a dot lattice");
+ render();
+}
+document.querySelectorAll(".lang button").forEach(function(b){b.addEventListener("click",function(){setLang(b.dataset.lang)})});
+function el(tag,attrs,kids){var e=document.createElement(tag);if(attrs)for(var k in attrs){if(k==="text")e.textContent=attrs[k];else e.setAttribute(k,attrs[k])}(kids||[]).forEach(function(c){if(c)e.appendChild(c)});return e}
+function safe(p){return typeof p==="string"&&/^[a-z0-9\-\/._]+$/i.test(p)&&p.indexOf("..")<0}
+function fmt(s){if(!s&&s!==0)return"";var m=Math.floor(s/60),r=Math.round(s%60);if(r===60){m++;r=0}return m+":"+(r<10?"0":"")+r}
+function stopOthers(except){document.querySelectorAll("#films video").forEach(function(v){if(v!==except)v.pause()})}
+function play(f,scr){
+ var page=BASE+f.page;
+ var v=el("video",{controls:"",playsinline:"",preload:"auto",crossorigin:"anonymous",poster:BASE+f.poster,"aria-label":f.title});
+ v.src=page+"video.mp4";
+ var tr=[["es","Español"],["en","English"]];
+ tr.forEach(function(x){var t=el("track",{kind:"subtitles",srclang:x[0],label:x[1],src:page+"captions."+x[0]+".vtt"});if(x[0]===lang&&f.language!==("en"))t.setAttribute("default","");v.appendChild(t)});
+ v.addEventListener("play",function(){stopOthers(v)});
+ scr.innerHTML="";scr.appendChild(v);
+ var p=v.play();if(p&&p.catch)p.catch(function(){});
+ v.focus();
+}
+function card(f){
+ var t=T[lang];
+ var scr=el("div",{"class":"scr"});
+ var btn=el("button",{type:"button","aria-label":t.play+": "+f.title},[
+  el("img",{src:BASE+f.poster,alt:"",loading:"lazy",decoding:"async",width:"720",height:"1280"}),
+  el("span",{"class":"play","aria-hidden":"true"},[(function(){var s=document.createElementNS("http://www.w3.org/2000/svg","svg");s.setAttribute("width","22");s.setAttribute("height","22");s.setAttribute("viewBox","0 0 22 22");s.innerHTML='<path d="M6 3 L19 11 L6 19 Z" fill="#111"/>';return s})()])
+ ]);
+ btn.addEventListener("click",function(){play(f,scr)});
+ scr.appendChild(btn);
+ var meta=el("div",{"class":"meta"},[
+  el("h3",{"class":"h t",text:f.title}),
+  f.subtitle?el("p",{"class":"s",text:f.subtitle}):null,
+  f.approved_by_principal===false?el("span",{"class":"badge mono",text:t.draft}):null,
+  el("div",{"class":"m mono"},[
+   el("span",{text:(f.language||"")+(f.duration?" · "+fmt(f.duration):"")+(f.license?" · "+f.license:"")}),
+   el("a",{href:BASE+f.page,text:t.film})
+  ])
+ ]);
+ return el("article",{"class":"film"},[scr,meta]);
+}
+function render(){
+ var box=document.getElementById("films");if(!box||state==="loading")return;
+ var t=T[lang];
+ // keep a playing video in place on language switch
+ if(box.querySelector("video")&&state==="ok"){
+  box.querySelectorAll(".film").forEach(function(a,i){var f=films[i];var b=a.querySelector(".scr button");if(b)b.setAttribute("aria-label",t.play+": "+f.title);var l=a.querySelector(".m a");if(l)l.textContent=t.film;var d=a.querySelector(".badge");if(d)d.textContent=t.draft});
+  return;
+ }
+ box.innerHTML="";
+ if(state==="err"){box.style.display="block";box.appendChild(el("div",{"class":"note"},[el("p",{text:t.err,style:"margin:0 0 10px"}),el("a",{"class":"btn",href:BASE,text:t.errBtn})]));return}
+ if(!films.length){box.style.display="block";box.appendChild(el("p",{"class":"note",text:t.empty}));return}
+ box.style.display="";
+ films.forEach(function(f){box.appendChild(card(f))});
+}
+// films are listed newest first in motion_pictures.json (the sala adds each new film at the top)
+fetch(BASE+"motion_pictures.json",{cache:"no-cache"}).then(function(r){if(!r.ok)throw new Error(r.status);return r.json()}).then(function(j){
+ films=(Array.isArray(j.films)?j.films:[]).filter(function(f){return f&&f.slug&&safe(f.page)&&safe(f.poster)&&f.title});
+ state="ok";render();
+}).catch(function(){state="err";render()});
+// hero loop: autoplay only when motion is welcome
+var hero=document.getElementById("hero");
+var mq=window.matchMedia?window.matchMedia("(prefers-reduced-motion: reduce)"):{matches:false};
+function heroMotion(){if(!hero)return;if(mq.matches){hero.pause();hero.setAttribute("controls","");hero.removeAttribute("autoplay")}else{hero.removeAttribute("controls");var p=hero.play();if(p&&p.catch)p.catch(function(){hero.setAttribute("controls","")})}}
+heroMotion();if(mq.addEventListener)mq.addEventListener("change",heroMotion);
+setLang(lang);
+})();
+</script>
+</body>
+</html>
